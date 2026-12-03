@@ -1,0 +1,48 @@
+{
+  "sessionId": 1796328879247,
+  "timestamp": "2026-12-03T20:14:53.887Z",
+  "userAgent": "Mozilla/5.0 (Linux; Android 16; RMX3930 Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.66 Mobile Safari/537.36 Instagram 457.0.0.55.73 Android (36/16; 360dpi; 720x1600; realme; RMX3930; RE6054; ums9230_latte; ar_DZ; 1122313706; IABMV/1)",
+  "platform": "Linux aarch64",
+  "language": "ar-DZ",
+  "languages": [
+    "ar-DZ",
+    "en-US"
+  ],
+  "hardwareConcurrency": 8,
+  "deviceMemory": 4,
+  "maxTouchPoints": 2,
+  "cookieEnabled": true,
+  "doNotTrack": null,
+  "screen": {
+    "width": 320,
+    "height": 712,
+    "availWidth": 320,
+    "availHeight": 712,
+    "colorDepth": 24,
+    "pixelRatio": 2.25
+  },
+  "window": {
+    "innerWidth": 320,
+    "innerHeight": 575,
+    "outerWidth": 320,
+    "outerHeight": 576
+  },
+  "timezone": "Africa/Algiers",
+  "timezoneOffsetMin": -60,
+  "canvas": "68hZ7a6XFrAAVy+HzWp0fbXA/wMAAP//D6A+IAAAAAZJREFUAwADXWDxb/TQTgAAAABJRU5ErkJggg==",
+  "webgl": {
+    "vendor": "ARM",
+    "renderer": "Mali-G57",
+    "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+  },
+  "network": {
+    "type": "4g",
+    "downlink": 9.5,
+    "rtt": null,
+    "saveData": null
+  },
+  "game": {
+    "score": 29,
+    "duration": 30
+  }
+}
