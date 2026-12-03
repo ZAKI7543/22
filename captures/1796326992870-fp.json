@@ -1,0 +1,53 @@
+{
+  "sessionId": 1796326992870,
+  "timestamp": "2026-12-03T19:43:18.193Z",
+  "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "platform": "Linux armv81",
+  "language": "ar-DZ",
+  "languages": [
+    "ar-DZ",
+    "en-DZ",
+    "fr-DZ",
+    "fr",
+    "ar",
+    "en-US",
+    "en"
+  ],
+  "hardwareConcurrency": 8,
+  "deviceMemory": 4,
+  "maxTouchPoints": 5,
+  "cookieEnabled": true,
+  "doNotTrack": null,
+  "screen": {
+    "width": 360,
+    "height": 780,
+    "availWidth": 360,
+    "availHeight": 780,
+    "colorDepth": 24,
+    "pixelRatio": 3
+  },
+  "window": {
+    "innerWidth": 360,
+    "innerHeight": 699,
+    "outerWidth": 360,
+    "outerHeight": 699
+  },
+  "timezone": "Africa/Algiers",
+  "timezoneOffsetMin": -60,
+  "canvas": "4GrrkzPbXSsjYAKuVj42s9G1NQL/DwAA///2jzBpAAAABklEQVQDAB9aGgBvHn0aAAAAAElFTkSuQmCC",
+  "webgl": {
+    "vendor": "Google Inc. (ARM)",
+    "renderer": "ANGLE (ARM, Mali-G76, OpenGL ES 3.2)",
+    "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+  },
+  "network": {
+    "type": "4g",
+    "downlink": 1.75,
+    "rtt": 100,
+    "saveData": null
+  },
+  "game": {
+    "score": 0,
+    "duration": 30
+  }
+}
