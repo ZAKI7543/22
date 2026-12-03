@@ -1,0 +1,46 @@
+{
+  "sessionId": 1796328300241,
+  "timestamp": "2026-12-03T20:05:21.684Z",
+  "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/24B156 Instagram 457.0.0.34.70 (iPhone14,3; iOS 27_2_1; fr_FR; fr; scale=3.00; 1284x2778; IABMV/1; 1120547232) Safari/604.1",
+  "platform": "iPhone",
+  "language": "fr-FR",
+  "languages": [
+    "fr-FR"
+  ],
+  "hardwareConcurrency": 4,
+  "deviceMemory": null,
+  "maxTouchPoints": 5,
+  "cookieEnabled": true,
+  "screen": {
+    "width": 428,
+    "height": 926,
+    "availWidth": 428,
+    "availHeight": 926,
+    "colorDepth": 24,
+    "pixelRatio": 3
+  },
+  "window": {
+    "innerWidth": 428,
+    "innerHeight": 835,
+    "outerWidth": 428,
+    "outerHeight": 835
+  },
+  "timezone": "Etc/GMT-1",
+  "timezoneOffsetMin": -60,
+  "canvas": "oBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCDQHgf8D0P4S9yRqMBUAAAAASUVORK5CYII=",
+  "webgl": {
+    "vendor": "Apple Inc.",
+    "renderer": "Apple GPU",
+    "version": "WebGL 1.0"
+  },
+  "network": {
+    "type": null,
+    "downlink": null,
+    "rtt": null,
+    "saveData": null
+  },
+  "game": {
+    "score": 31,
+    "duration": 30
+  }
+}
